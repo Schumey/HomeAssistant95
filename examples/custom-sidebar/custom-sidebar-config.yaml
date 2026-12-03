@@ -3,6 +3,9 @@
 #  Version: 4.12.2
 #
 #  Requires: Custom Sidebar (HACS, https://github.com/elchininet/custom-sidebar)
+#            Custom Sidebar 18 or later needs Home Assistant 2026.12 or later and
+#            loads as /hacsfiles/custom-sidebar/custom-sidebar-plugin-public.js
+#            (frontend > extra_module_url; before 18: custom-sidebar-plugin.js).
 #  File:     /config/www/custom-sidebar-config.yaml
 #
 #  Every color is a ha95-* variable, so the sidebar follows whichever

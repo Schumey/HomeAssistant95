@@ -13,7 +13,7 @@ Ausklappmenüs hängen an einem Eintrag der Seitenleiste. Dafür braucht man als
 
 ## 1. Seitenleisten-Look (Custom Sidebar)
 
-1. [Custom Sidebar](https://github.com/elchininet/custom-sidebar) aus dem Marketplace installieren (**Einstellungen → Marketplace**, vor Home Assistant 2026.11 über HACS).
+1. [Custom Sidebar](https://github.com/elchininet/custom-sidebar) aus dem Marketplace installieren (**Einstellungen → Marketplace**, vor Home Assistant 2026.11 über HACS) und laden, wie es in dessen README steht. Seit Custom Sidebar 18 (braucht Home Assistant 2026.12 oder neuer) heißt die Datei in `frontend` → `extra_module_url` `/hacsfiles/custom-sidebar/custom-sidebar-plugin-public.js`. Ein alter Eintrag mit `custom-sidebar-plugin.js` lädt nicht mehr: Die Seitenleiste bleibt dann ohne Anpassungen, und die Browser-Konsole meldet einen 404.
 2. [`examples/custom-sidebar/custom-sidebar-config.yaml`](../examples/custom-sidebar/custom-sidebar-config.yaml) nach `/config/www/custom-sidebar-config.yaml` kopieren.
 3. Im Abschnitt `order` die Namen und Entitäts-IDs an dein System anpassen. `item` ist der sichtbare Name eines Eintrags (Groß-/Kleinschreibung egal).
 4. Seite neu laden.

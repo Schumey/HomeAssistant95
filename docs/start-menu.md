@@ -13,7 +13,7 @@ Flyout menus hang off a sidebar entry, so for those you need both parts.
 
 ## 1. Sidebar look (Custom Sidebar)
 
-1. Install [Custom Sidebar](https://github.com/elchininet/custom-sidebar) from the Marketplace (**Settings → Marketplace**, before Home Assistant 2026.11 from HACS).
+1. Install [Custom Sidebar](https://github.com/elchininet/custom-sidebar) from the Marketplace (**Settings → Marketplace**, before Home Assistant 2026.11 from HACS) and load it as its README says. Since Custom Sidebar 18 (needs Home Assistant 2026.12 or later) the file in `frontend` → `extra_module_url` is `/hacsfiles/custom-sidebar/custom-sidebar-plugin-public.js`. An older entry with `custom-sidebar-plugin.js` no longer loads: the sidebar then stays unstyled and the browser console shows a 404.
 2. Copy [`examples/custom-sidebar/custom-sidebar-config.yaml`](../examples/custom-sidebar/custom-sidebar-config.yaml) to `/config/www/custom-sidebar-config.yaml`.
 3. Adjust the names and entity IDs in the `order` section to your setup. `item` is the visible name of a sidebar entry (case-insensitive).
 4. Reload the page.
