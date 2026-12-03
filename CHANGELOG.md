@@ -4,6 +4,11 @@
 
 All notable changes to this project. Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versioning follows [SemVer](https://semver.org/).
 
+## [4.12.3] – 2026-12-03
+
+### Changed
+- **Home Assistant 2026.12 / Custom Sidebar 18:** the [Start menu guide](docs/start-menu.md) and the example `custom-sidebar-config.yaml` note that Custom Sidebar 18 needs Home Assistant 2026.12 or later and is loaded as `/hacsfiles/custom-sidebar/custom-sidebar-plugin-public.js` in `frontend` → `extra_module_url`. An old entry with `custom-sidebar-plugin.js` gives a 404 and the sidebar loses its look (Start title with clock, hover colour, extra lines under the entries). Nothing in the themes or modules had to change for 2026.12 or UIX 9.2.
+
 ## [4.12.2] – 2026-11-17
 
 ### Fixed
